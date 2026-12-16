@@ -5,7 +5,10 @@
 
 **CS & Applied Statistics @ University of Toronto**
 `Low-level systems · Machine Learning · Artificial Intelligence · Robotics`
-<sub>Learning how things work from the ground up, then building them.</sub>
+
+<sub>
+Learning how things work from the ground up, then building them.
+</sub>
 
 </div>
 
