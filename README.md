@@ -45,10 +45,30 @@ If you're building something interesting, let's connect.
 
 ## 🤝 Connect
 
+## 🤝 Connect
+
 <p align="center">
-  <a href="https://github.com/Austin-Codes-Projects"><img src="https://skillicons.dev/icons?i=github" height="40"/></a>
-  <a href="https://linkedin.com/in/austinsunesh"><img src="https://skillicons.dev/icons?i=linkedin" height="40"/></a>
-  <a href="mailto:austinsunesh@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40"/></a>
+  <a href="https://github.com/Austin-Codes-Projects">
+    <img src="https://skillicons.dev/icons?i=github" height="40"/>
+  </a>
+  <a href="https://www.linkedin.com/in/austinsunesh">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="40"/>
+  </a>
+  <a href="mailto:austinsunesh@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" height="40"/>
+  </a>
+  <a href="https://devpost.com/austinsunesh">
+    <img src="https://img.shields.io/badge/Devpost-003E54?style=for-the-badge&logo=devpost&logoColor=white" height="40"/>
+  </a>
+  <a href="https://leetcode.com/u/W9Gb7WEujt/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" height="40"/>
+  </a>
+  <a href="https://forge.coreweave.com/profile/austin-sunesh">
+    <img src="https://img.shields.io/badge/CoreWeave_Forge-00AEEF?style=for-the-badge" height="40"/>
+  </a>
+  <a href="https://discord.com/users/565960113232543784">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="40"/>
+  </a>
 </p>
 
 ---
