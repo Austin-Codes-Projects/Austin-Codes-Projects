@@ -42,9 +42,6 @@ I am eager to learn new skills, take feedback seriously, and am willing to put i
 If you're building something interesting, let's connect.
 
 ---
-
-## 🤝 Connect
-
 ## 🤝 Connect
 
 <p align="center">
